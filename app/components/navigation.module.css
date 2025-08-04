@@ -1,0 +1,15 @@
+.nav-bar {
+    display: flex;
+    padding-inline: 1.5rem;
+    height: 3rem;
+    justify-content: space-between;
+}
+.nav-bar > div, .nav-bar > ul {
+    display:flex;
+    align-items: center;
+}
+
+.nav-bar > ul {
+    display: flex;
+    gap: 2rem;
+}
